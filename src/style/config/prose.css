@@ -1,0 +1,96 @@
+@layer components {
+   .prose {
+      @apply [--prose-color:var(--color-black)] dark:[--prose-color:var(--color-white)] max-md:[&_br]:hidden;
+      & > * + * {
+         @apply mt-from-16 mt-to-24;
+      }
+      h1 {
+         @apply text-from-40 text-to-64 leading-from-100 leading-to-112 text-(--prose-color);
+      }
+      h2 {
+         @apply text-from-32 text-to-52 leading-from-105 leading-to-115 text-(--prose-color);
+      }
+      h3 {
+         @apply text-from-28 text-to-44 leading-from-110 leading-to-120 text-(--prose-color);
+      }
+      h4 {
+         @apply text-from-24 text-to-36 leading-from-115 leading-to-125 text-(--prose-color);
+      }
+      h5 {
+         @apply text-from-20 text-to-28 leading-from-120 leading-to-130 text-(--prose-color);
+      }
+      h6 {
+         @apply text-from-18 text-to-24 leading-from-125 leading-to-135 text-(--prose-color);
+      }
+      blockquote {
+         @apply text-from-16 text-to-20 leading-from-135 leading-to-155 border-l-2 border-(--prose-color) pl-2 text-(--prose-color) italic lg:border-l-4 lg:pl-4;
+         & > * + * {
+            @apply mt-from-8 mt-to-16;
+         }
+      }
+      p,
+      li {
+         @apply text-from-14 text-to-16 leading-from-155 leading-to-160 text-(--prose-color);
+      }
+      ol,
+      ul {
+         @apply list-inside marker:text-inherit;
+         & > * + * {
+            @apply mt-from-4 mt-to-8;
+         }
+      }
+      ol {
+         @apply list-decimal;
+      }
+      ul {
+         @apply list-disc;
+      }
+      a {
+         @apply bg-gradient-to-r from-(--prose-color) to-(--prose-color) bg-[size:0%_1px] bg-[position:bottom_left] bg-no-repeat text-(--prose-color) duration-200 hover:bg-[size:100%_1px] hover:text-(--color-primary);
+      }
+      strong,
+      b {
+         @apply font-bold;
+      }
+      em,
+      i {
+         @apply italic;
+      }
+      &.body-xl {
+         p,
+         li {
+            @apply text-from-18 text-to-24 leading-from-145 leading-to-150 text-(--prose-color);
+         }
+      }
+      &.body-lg {
+         p,
+         li {
+            @apply text-from-16 text-to-20 leading-from-150 leading-to-155 text-(--prose-color);
+         }
+      }
+      &.body-md {
+         p,
+         li {
+            @apply text-from-16 text-to-18 leading-from-155 leading-to-160 text-(--prose-color);
+         }
+      }
+      &.body-sm {
+         p,
+         li {
+            @apply text-from-14 text-to-16 leading-from-160 leading-to-160 text-(--prose-color);
+         }
+      }
+      &.body-xs {
+         p,
+         li {
+            @apply text-from-12 text-to-14 leading-from-160 leading-to-160 text-(--prose-color);
+         }
+      }
+      &.muted {
+         p,
+         li {
+            @apply text-(--prose-color)/65;
+         }
+      }
+   }
+}

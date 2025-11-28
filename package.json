@@ -1,0 +1,35 @@
+{
+   "name": "pentail",
+   "private": true,
+   "version": "7.0.1",
+   "description": "html boilerplate for projects",
+   "author": "Mustafa Söylemez",
+   "type": "module",
+   "license": "UNLICENSED",
+   "scripts": {
+      "watch": "vite",
+      "build": "vite build --emptyOutDir",
+      "preview": "yarn build && vite preview"
+   },
+   "devDependencies": {
+      "@tailwindcss/postcss": "^4.1.14",
+      "@webtaya/handlebars-config": "^0.1.53",
+      "@webtaya/script-config": "^0.0.54",
+      "@webtaya/style-config": "^1.3.35",
+      "fast-glob": "^3.3.3",
+      "postcss": "^8.5.6",
+      "prettier": "^3.6.2",
+      "prettier-plugin-tailwindcss": "^0.6.14",
+      "tailwindcss": "^4.1.14",
+      "vite": "^7.1.9",
+      "vite-plugin-handlebars": "^2.0.0",
+      "yarn-upgrade-all": "^0.7.5"
+   },
+   "dependencies": {
+      "@fancyapps/ui": "^6.0.34",
+      "gsap": "^3.13.0",
+      "js-cookie": "^3.0.5",
+      "lenis": "^1.3.11",
+      "swiper": "^12.0.2"
+   }
+}

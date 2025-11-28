@@ -1,0 +1,20 @@
+[
+   {
+      "label": "Menu Item 1",
+      "url": "javascript:void(0);"
+   },
+   {
+      "label": "Menu Item 2",
+      "url": "javascript:void(0);",
+      "list": [
+         {
+            "label": "Submenu Item 1",
+            "url": "javascript:void(0);"
+         },
+         {
+            "label": "Submenu Item 2",
+            "url": "javascript:void(0);"
+         }
+      ]
+   }
+]

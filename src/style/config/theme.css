@@ -1,0 +1,14 @@
+@theme {
+   /* Color - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  */
+
+   /* Font Family - - - - - - - - - - - - - - - - - - - - - - - - - -  */
+   --font-sans: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+   /* Other - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  */
+   --spacing: 0.0625rem;
+}
+
+body {
+   font-family: var(--font-sans);
+   color: var(--color-black);
+}

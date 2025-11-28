@@ -1,0 +1,27 @@
+{{~variable "popoverID" "gdpr"~}}
+<dialog id="{{ @root.popoverID }}" popover class="group/dialog pointer-events-none fixed inset-0 m-0 grid size-full grid-cols-1 overflow-x-hidden overflow-y-auto border-none bg-transparent p-(--side-space) transition-discrete duration-300 backdrop:bg-black/10 backdrop:opacity-0 backdrop:backdrop-blur-[24px] backdrop:transition-discrete backdrop:duration-300 open:pointer-events-auto open:backdrop:opacity-100 open:starting:backdrop:opacity-0">
+   <button type="button" class="absolute inset-0 block size-full cursor-pointer opacity-0" popovertarget="{{ @root.popoverID }}" popovertargetaction="hide"></button>
+
+   <div class="ease-brave-strangers p-from-24 p-to-80 relative m-auto hidden w-full max-w-1024 -translate-y-[5%] border border-black/20 bg-white opacity-0 transition-discrete duration-300 group-open/dialog:block group-open/dialog:translate-y-0 group-open/dialog:opacity-100 group-open/dialog:delay-150 group-open/dialog:starting:translate-y-[5%] group-open/dialog:starting:opacity-0">
+      <button type="button" class="group size-from-24 size-to-120 flex cursor-pointer items-center justify-center max-xl:mr-0 max-xl:ml-auto xl:absolute xl:top-0 xl:right-0" popovertarget="{{ @root.popoverID }}" popovertargetaction="hide">
+         {{> inlines/icon/cross class="size-from-16 size-to-24 fill-black duration-250 group-hover:-rotate-90"}}
+      </button>
+
+      <article class="prose relative z-5 block w-full">
+         <h2>Privacy Policy</h2>
+         <p> This Privacy Policy explains how we collect, use, and protect your personal data in accordance with the General Data Protection Regulation (GDPR). By using our website and services, you acknowledge that your personal data may be processed as described in this notice. </p>
+
+         <p> We may collect personal data such as your name, contact details, email address, IP address, technical information about your device, and any data you provide voluntarily when using our services. In addition, we may collect usage information through cookies and similar technologies to ensure the proper functioning of our website and to improve user experience. </p>
+
+         <p> Your personal data is processed for a variety of purposes including providing access to our services, handling inquiries and support requests, improving the quality of our website, complying with legal obligations, preventing fraud or abuse, and where you have given consent, sending you marketing communications. We always ensure that a valid legal basis exists for each processing activity, such as consent, contractual necessity, legal obligation, or our legitimate interests. </p>
+
+         <p> We do not sell or trade your personal information. However, we may share it with carefully selected third parties such as service providers, hosting partners, analytics companies, and business partners who support the operation of our website and services. These parties are contractually required to handle your data securely and only for the purposes we specify. </p>
+
+         <p> If your data is transferred outside the European Economic Area, we take appropriate safeguards to ensure adequate protection, including the use of Standard Contractual Clauses approved by the European Commission. We retain personal data only as long as necessary for the purposes outlined in this policy, or as required by applicable law. After this period, your data is securely deleted or anonymised. </p>
+
+         <p> Under GDPR, you have several rights including the right to access your data, request correction or deletion, restrict processing, object to processing, and request data portability. Where processing is based on consent, you may withdraw your consent at any time. To exercise your rights, you can contact us at <a href="mailto:[your-email]">[your-email]</a>. If you believe your rights have been violated, you also have the right to lodge a complaint with your local data protection authority. </p>
+
+         <p> We regularly review and may update this Privacy Policy to reflect changes in our practices, technologies, or legal requirements. Any updates will be published on this page with a revised “last updated” date. We encourage you to review this policy periodically to stay informed about how we are protecting your data. </p>
+      </article>
+   </div>
+</dialog>

@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+@import '@webtaya/style-config';
+@import 'swiper/swiper-bundle.css';
+/* @import '@fancyapps/ui/dist/fancybox/fancybox.css'; */
+
+@import './config/theme.css';
+@import './config/fonts.css';
+@import './config/prose.css';
+@import './config/animation.css';
